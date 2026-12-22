@@ -51,9 +51,9 @@ Mkv, Mk3d, Mp4, Mov, Webm, Ogm, Ogg, Flv, Avi, Rm, Rmvb, Flac, Opus, Spx, Ape, M
 Properties refer to the info shown for each file in Explorer, such as length, width, height, title, channels and so on.
 
 <p align="center"><br/>
-<a href="assets/screenshots/showcase-1.png"><img src="assets/screenshots/showcase-1.png" alt="IcarosConfig in dark and light mode" width="255" /></a>&nbsp;
-<a href="assets/screenshots/showcase-2.png"><img src="assets/screenshots/showcase-2.png" alt="Icaros thumbnails and cover art in Windows Explorer" width="272" /></a>&nbsp;
-<a href="assets/screenshots/showcase-3.png"><img src="assets/screenshots/showcase-3.png" alt="Icaros properties in the Windows Explorer details pane" width="151" /></a>
+<img src="https://raw.githubusercontent.com/Xanashi/Icaros/master/assets/screenshots/showcase-1.png" alt="IcarosConfig in dark and light mode" width="255" />&nbsp;
+<img src="https://raw.githubusercontent.com/Xanashi/Icaros/master/assets/screenshots/showcase-2.png" alt="Icaros thumbnails and cover art in Windows Explorer" width="272" />&nbsp;
+<img src="https://raw.githubusercontent.com/Xanashi/Icaros/master/assets/screenshots/showcase-3.png" alt="Icaros properties in the Windows Explorer details pane" width="151" />
 <br/>&nbsp;</p>
 
 <br/>
@@ -382,7 +382,7 @@ IcarosConfig will automatically handle any changes on-the-fly.
 ### Thumbnailing Options
 
 <p align="center"><br/>
-<a href="assets/screenshots/thumbnailing.png"><img src="assets/screenshots/thumbnailing.png" alt="IcarosConfig - THUMBNAILING page" width="600" /></a>
+<img src="https://raw.githubusercontent.com/Xanashi/Icaros/master/assets/screenshots/thumbnailing.png" alt="IcarosConfig - THUMBNAILING page" width="600" />
 <br/>&nbsp;</p>
 
 #### ADDING FILETYPES
@@ -470,7 +470,7 @@ This is currently also the best way to remove singular filetypes from the list.
 ### Property Options
 
 <p align="center"><br/>
-<a href="assets/screenshots/properties.png"><img src="assets/screenshots/properties.png" alt="IcarosConfig - PROPERTIES page" width="600" /></a>
+<img src="https://raw.githubusercontent.com/Xanashi/Icaros/master/assets/screenshots/properties.png" alt="IcarosConfig - PROPERTIES page" width="600" />
 <br/>&nbsp;</p>
 
 You can enable/disable Explorer Properties for specific filetypes via the checkboxes located on the PROPERTIES page.
@@ -494,9 +494,7 @@ it did in previous versions of Icaros.
 
 ### How a thumbnail finds its way to Explorer
 
-<a href="assets/icaros-cache-flowchart.png">
-  <img src="assets/icaros-cache-flowchart.png" alt="Flowchart showing how File Explorer, the Windows Cache, the Icaros Thumbnail Provider and the Icaros Cache work together" />
-</a>
+<img src="https://raw.githubusercontent.com/Xanashi/Icaros/master/assets/icaros-cache-flowchart.png" alt="Flowchart showing how File Explorer, the Windows Cache, the Icaros Thumbnail Provider and the Icaros Cache work together" />
 
 <p align="center"><sub>Click the chart to view it in full size.</sub></p>
 <br/>
@@ -519,7 +517,7 @@ rendering delay even when the cache is used.
 ### Cache options
 
 <p align="center"><br/>
-<a href="assets/screenshots/cache.png"><img src="assets/screenshots/cache.png" alt="IcarosConfig - CACHE page" width="600" /></a>
+<img src="https://raw.githubusercontent.com/Xanashi/Icaros/master/assets/screenshots/cache.png" alt="IcarosConfig - CACHE page" width="600" />
 <br/>&nbsp;</p>
 
 On the CACHE page of IcarosConfig, you can find several options for the internal cache:
@@ -712,7 +710,7 @@ Windows Registry Editor Version 5.00
 ## Additional GUI Features
 
 <p align="center"><br/>
-<a href="assets/screenshots/ui-settings.png"><img src="assets/screenshots/ui-settings.png" alt="IcarosConfig in different colors" width="300" /></a>
+<img src="https://raw.githubusercontent.com/Xanashi/Icaros/master/assets/screenshots/ui-settings.png" alt="IcarosConfig in different colors" width="300" />
 <br/>&nbsp;</p>
 
 If you click the gear icon in the upper right corner of IcarosConfig, you'll find the 'UI settings' page.
