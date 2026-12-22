@@ -1,0 +1,30 @@
+name: Feature or filetype request
+description: Suggest a new feature, or a new filetype for Icaros to support
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of request is it?
+      options:
+        - New filetype (thumbnails)
+        - New filetype (properties)
+        - New property
+        - New feature / option
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What would you like Icaros to do, and why would it be useful?
+    validations:
+      required: true
+
+  - type: textarea
+    id: sample
+    attributes:
+      label: Sample file
+      description: For filetype requests, please attach (or link to) a sample file, as it's often not possible to add support without one.

@@ -1,0 +1,78 @@
+name: Bug report
+description: Thumbnails or properties not working as expected, crashes, or other problems
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to report a bug! ^__^
+        Please fill out as much as you can, it makes it a lot easier to find and fix the issue.
+
+  - type: input
+    id: icaros-version
+    attributes:
+      label: Icaros version
+      description: Shown in the bottom right corner of IcarosConfig
+      placeholder: e.g. 4.0.0 Beta 1
+    validations:
+      required: true
+
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows version
+      placeholder: e.g. Windows 11 24H2 (64-bit)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      multiple: true
+      options:
+        - Thumbnailing
+        - Properties
+        - Icaros Cache / Cache Indexer
+        - Atlas (SVG, PDF, JXL)
+        - IcarosConfig (the GUI)
+        - Installer
+    validations:
+      required: true
+
+  - type: input
+    id: filetypes
+    attributes:
+      label: Affected filetype(s)
+      placeholder: e.g. mkv, flac, cbz
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: What did you expect to happen, and what happened instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Activate thumbnailing
+        2. Open a folder with ...
+        3. ...
+
+  - type: textarea
+    id: sample
+    attributes:
+      label: Sample file and screenshots
+      description: |
+        If possible, attach (or link to) a sample file that shows the problem.
+        A screenshot of the Debug Page (TOOLS > DEBUG) with the file dropped onto it also helps a lot!
+
+  - type: textarea
+    id: other
+    attributes:
+      label: Other shell extensions or codec packs installed
+      description: e.g. K-Lite Codec Pack, Shark007, other thumbnail tools

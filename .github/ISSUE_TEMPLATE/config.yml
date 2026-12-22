@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and discussions
+    url: https://github.com/Xanashi/Icaros/discussions
+    about: Ask questions and share ideas with other Icaros users
+  - name: Help translate Icaros
+    url: https://github.com/Xanashi/Icaros/discussions/29
+    about: A simple guide on how to translate Icaros into your language
