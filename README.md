@@ -326,7 +326,7 @@ Check the [Manual Registration](#manual-registration) section below for further 
 | Icaros Thumbnail Provider | Windows Vista, 7, 8/8.1, 10 or 11 |
 | Icaros Property Handler | Windows Vista, 7, 8/8.1, 10 or 11 |
 | Atlas add-on (optional) | Windows 7 or newer |
-| IcarosConfig (the GUI) | [.NET Framework 4](https://www.microsoft.com/en-us/download/details.aspx?id=17851) (preinstalled on most Windows versions, otherwise installed automatically by the installer) |
+| IcarosConfig (the GUI) | [.NET Framework 4.6](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net46) (preinstalled on most Windows versions, otherwise installed automatically by the installer) |
 
 <details>
 <summary><b>Windows XP (legacy)</b></summary>
